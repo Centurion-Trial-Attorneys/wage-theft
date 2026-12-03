@@ -19,7 +19,7 @@ Next:
 - [x] Illegal paycheck deductions in California
 - [x] Reimbursement for phone, mileage and work expenses (Labor Code section 2802)
 - [x] Salaried but not exempt: who really qualifies for no overtime
-- [ ] Split shift and reporting time pay
+- [x] Split shift and reporting time pay
 - [ ] Itemized wage statements: what your pay stub must show
 - [ ] Filing a wage claim with the Labor Commissioner vs. a lawsuit
 - [ ] Retaliation for complaining about pay: your rights under Labor Code section 98.6
